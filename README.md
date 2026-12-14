@@ -1,9 +1,9 @@
 # IGT Format Mapping
 
-This repository contains examples of files in various formats that are used for language data, illustrating how the same data is formatted in various computational, archival, and fieldwork linguistics format/schemas. File formats are organized by directories. A directory contains one file for each language project/dataset and the other directories shows how that the information in that project/dataset would (or would not) appear in the other formats.  
+This repository contains examples of files in various formats that are used for language data, illustrating how the same data is formatted in various computational, archival, and fieldwork linguistics format/schemas. File formats are organized by directories. A directory contains one file for each language project/dataset and the other directories shows how that the information in that project/dataset would (or would not) appear in the other formats.  We assume users of this repo are familiar underlying data models such as XML, CSV/TSV, and plain text.
 
 # Why?
-These mapped formats are meant to serve as a starting point for programmers looking to create converters between commonly used linguistic data formats. They can also be used by application designers to understand the structure of certain format schemas so they can add compatability between their programs and other linguistic softwares. Linguistic and computational knowledge is not assumed, but we do assume users are familiar underlying data models: XML, CSV/TSV, and plain text.
+The examples and documentation are intended for programmers developing software for linguistics research or language revitalization. Academic and community linguists are faced with a variety of tasks that no single app can accomplish. Therefore, exporting or converting linguistic data to commonly used linguistic data formats is essential. This resources compares the structure of various data schemas, supporting developers to support data portability between linguistic software. 
 
 ## What?
 Primarily, this repository focuses on how various programs represent [interlinear glossed text](https://en.wikipedia.org/wiki/Interlinear_gloss) (IGT), particularly when morphological segmentation and glosses are included.
